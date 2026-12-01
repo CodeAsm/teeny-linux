@@ -31,7 +31,7 @@ Updated to the latest I know Kernelroot
 
 | Package        | Version    | Date        |
 | :------------- | :--------- | ----------: |
-| Linux kernel   | 7.3.6      | 2026-11-23  |
+| Linux kernel   | 7.3.7      | 2026-11-30  |
 | BusyBox        | 1.38.0     | 2026-05-13  |
 | Dropbear       | 2026.94    | 2026-07-23  |
 
